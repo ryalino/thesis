@@ -1,0 +1,77 @@
+[
+  {
+    "title": "Cover",
+    "page": 1,
+    "level": 0
+  },
+  {
+    "title": "Table of Contents",
+    "page": 9,
+    "level": 0
+  },
+  {
+    "title": "Chapter 1 – General Introduction",
+    "page": 13,
+    "level": 0
+  },
+  {
+    "title": "Chapter 2 – Intraoperative Monitoring",
+    "page": 31,
+    "level": 1
+  },
+  {
+    "title": "Chapter 3 – Early Physiological and Neurological Monitoring",
+    "page": 61,
+    "level": 1
+  },
+  {
+    "title": "Chapter 4 – Helmet Use in Severe TBI",
+    "page": 87,
+    "level": 1
+  },
+  {
+    "title": "Chapter 5 – Glucose and Lactate Trajectories",
+    "page": 107,
+    "level": 1
+  },
+  {
+    "title": "Chapter 6 – External Validation and Prognostic Model Comparison",
+    "page": 125,
+    "level": 1
+  },
+  {
+    "title": "Chapter 7 – Prehospital Outcome Prediction Model",
+    "page": 145,
+    "level": 1
+  },
+  {
+    "title": "Chapter 8 – Discussion, Future Perspectives, and Conclusion",
+    "page": 163,
+    "level": 0
+  },
+  {
+    "title": "Summary",
+    "page": 177,
+    "level": 0
+  },
+  {
+    "title": "Samenvatting",
+    "page": 178,
+    "level": 0
+  },
+  {
+    "title": "Acknowledgments",
+    "page": 179,
+    "level": 0
+  },
+  {
+    "title": "About the Author",
+    "page": 184,
+    "level": 0
+  },
+  {
+    "title": "Portfolio",
+    "page": 186,
+    "level": 0
+  }
+]
